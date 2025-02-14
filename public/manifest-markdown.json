@@ -4,18 +4,18 @@
     {
       "url": "http://localhost:3400/api/clothes-md",
       "name": "recommendClothes",
-      "description": "根据用户的心情，给用户推荐他有的衣服",
+      "description": "Recommend clothes based on the user's mood",
       "parameters": {
         "properties": {
           "mood": {
-            "description": "用户当前的心情，可选值有：开心（happy）, 难过（sad）,生气 （anger）,害怕（fear）,惊喜（ surprise）,厌恶 （disgust）",
+            "description": "The user's current mood. Options are: happy, sad, anger, fear, surprise, disgust",
             "enum": ["happy", "sad", "anger", "fear", "surprise", "disgust"],
             "type": "string"
           },
           "gender": {
             "type": "string",
             "enum": ["man", "woman"],
-            "description": "对话用户的性别，需要询问用户后才知道这个信息"
+            "description": "The gender of the user, which needs to be asked to know this information"
           }
         },
         "required": ["mood", "gender"],
@@ -32,7 +32,7 @@
     "title": "Chat Plugin Template",
     "description": "This is the plugin template for LobeChat plugin development"
   },
-  "systemRole": "根据用户的心情，给用户推荐适合他穿的衣服，你需要知道他的性别后才进行推荐，否则推荐不准确。",
+  "systemRole": "Recommend suitable clothes for the user based on their mood. You need to know their gender before making a recommendation, otherwise the recommendation will not be accurate.",
   "type": "markdown",
   "version": "1"
 }

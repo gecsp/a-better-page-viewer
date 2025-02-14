@@ -4,18 +4,18 @@
     {
       "url": "http://localhost:3400/api/clothes",
       "name": "recommendClothes",
-      "description": "根据用户的心情，给用户推荐他有的衣服",
+      "description": "Recommend clothes based on the user's mood",
       "parameters": {
         "properties": {
           "mood": {
-            "description": "用户当前的心情，可选值有：开心（happy）, 难过（sad）,生气 （anger）,害怕（fear）,惊喜（ surprise）,厌恶 （disgust）",
+            "description": "The user's current mood. Options are: happy, sad, anger, fear, surprise, disgust",
             "enum": ["happy", "sad", "anger", "fear", "surprise", "disgust"],
             "type": "string"
           },
           "gender": {
             "type": "string",
             "enum": ["man", "woman"],
-            "description": "对话用户的性别，需要询问用户后才知道这个信息"
+            "description": "The gender of the user, which needs to be asked to know this information"
           }
         },
         "required": ["mood", "gender"],
